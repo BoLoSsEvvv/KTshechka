@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "timeTable.dtd">
+<timeTable>
+  <complexes>
+    <complex code="c001">
+      <name>Moskva</name>
+      <address>Selskohozyaystveniy 7k1</address>
+    </complex>
+    <complex code="c002">
+      <name>Moskva</name>
+      <address>Pushkina 5k2</address>
+    </complex>
+  </complexes>
+
+  <lessons>
+    <lesson no="1" complex="c001">
+      <date>2025-10-01</date>
+      <time>09:00</time>
+    </lesson>
+    <lesson no="2" complex="c001">
+      <date>2025-10-01</date>
+      <time>11:00</time>
+    </lesson>
+    <lesson no="3" complex="c002">
+      <date>2025-10-02</date>
+      <time>10:30</time>
+    </lesson>
+  </lessons>
+</timeTable>
